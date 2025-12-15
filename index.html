@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فال و دعانویس تخصصی | خانم مرضیه | دعاهای رزق و بخت‌گشایی</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mirza:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Amiri:wght@400;700&family=El+Messiri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2C5F2D; /* سبز طبیعت */
+            --secondary-color: #97BC62; /* سبز روشن */
+            --accent-color: #6B8E23; /* سبز زیتونی */
+            --gold-color: #D4AF37; /* طلایی */
+            --light-color: #F5F5DC; /* بژ روشن */
+            --dark-color: #2F4F4F; /* سبز تیره */
+            --text-color: #333333;
+            --shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --prayer-color: #8B4513; /* قهوه‌ای دعا */
+            --quran-color: #2E8B57; /* سبز قرآن */
+            --charity-color: #FF6B6B; /* قرمز کار خیر */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Mirza', serif;
+            color: var(--text-color);
+            line-height: 1.9;
+            background-color: #fff;
+            overflow-x: hidden;
+            letter-spacing: 0.2px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* هدر و ناوبری */
+        header {
+            background-color: rgba(255, 255, 255, 0.98);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 18px 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-icon {
+            color: var(--gold-color);
+            font-size: 2.8rem;
+            margin-left: 15px;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+        }
+
+        .logo-text {
+            font-family: 'Noto Nastaliq Urdu', serif;
+            font-size: 2.8rem;
+            color: var(--dark-color);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            line-height: 1.2;
+        }
+
+        .logo-text span {
+            color: var(--primary-color);
+            display: block;
+            font-size: 1.8rem;
+            margin-top: 5px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-right: 35px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 600;
+            font-size: 1.3rem;
+            font-family: 'El Messiri', sans-serif;
+            transition: var(--transition);
+            position: relative;
+            padding: 8px 0;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+            left: 0;
+            bottom: 0;
+            transition: var(--transition);
+            border-radius: 3px;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            color: var(--dark-color);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .mobile-menu-btn:hover {
+            color: var(--primary-color);
+            transform: rotate(90deg);
+        }
+
+        /* بخش هیرو */
+        .hero {
+            background: linear-gradient(135deg, rgba(245, 245, 220, 0.95) 0%, rgba(151, 188, 98, 0.85) 100%), url('https://images.unsplash.com/photo-1618367588411-d9a90fefa881?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 220px 0 140px;
+            text-align: center;
+            margin-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '﷽';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 15rem;
+            color: rgba(43, 95, 45, 0.05);
+            font-family: 'Amiri', serif;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 4.2rem;
+            color: var(--dark-color);
+            margin-bottom: 25px;
+            font-family: 'Noto Nastaliq Urdu', serif;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.1);
+            line-height: 1.3;
+        }
+
+        .hero h1 .highlight {
+            color: var(--primary-color);
+            font-family: 'Amiri', serif;
+            font-size: 4.5rem;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            color: var(--text-color);
+            max-width: 900px;
+            margin: 40px auto 50px;
+            font-family: 'El Messiri', sans-serif;
+            font-weight: 500;
+            padding: 0 20px;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: white;
+            padding: 18px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.3rem;
+            font-family: 'El Messiri', sans-serif;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(43, 95, 45, 0.3);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 100%;
+            background: linear-gradient(135deg, var(--dark-color), var(--primary-color));
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .btn:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 35px rgba(43, 95, 45, 0.4);
+        }
+
+        .btn:hover::before {
+            width: 100%;
+        }
+
+        /* بخش‌های محتوا */
+        section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 80px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 3.8rem;
+            color: var(--dark-color);
+            margin-bottom: 20px;
+            font-family: 'Noto Nastaliq Urdu', serif;
+            display: inline-block;
+            position: relative;
+        }
+
+        .section-title h2::before {
+            content: '✿';
+            position: absolute;
+            right: -40px;
+            top: 10px;
+            color: var(--gold-color);
+            font-size: 2.5rem;
+        }
+
+        .section-title h2::after {
+            content: '✿';
+            position: absolute;
+            left: -40px;
+            top: 10px;
+            color: var(--gold-color);
+            font-size: 2.5rem;
+        }
+
+        .section-title p {
+            color: var(--text-color);
+            max-width: 850px;
+            margin: 30px auto 0;
+            font-size: 1.4rem;
+            font-family: 'El Messiri', sans-serif;
+            font-weight: 500;
+            line-height: 1.9;
+        }
+
+        /* بخش درباره */
+        .about-section {
+            background: linear-gradient(135deg, #f9f9f5 0%, #f0f4e8 100%);
+            position: relative;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 70px;
+            align-items: center;
+        }
+
+        .about-image {
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            position: relative;
+            background: linear-gradient(135deg, var(--light-color), var(--secondary-color));
+            height: 550px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 5px solid var(--gold-color);
+        }
+
+        .about-image::before {
+            content: 'مرضیه دعانویس';
+            position: absolute;
+            color: var(--primary-color);
+            font-family: 'Noto Nastaliq Urdu', serif;
+            font-size: 2.2rem;
+            text-align: center;
+            padding: 20px;
+            font-weight: 700;
+            background: rgba(255, 255, 255, 0.9);
+            width: 100%;
+            bottom: 0;
+            padding: 15px;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+            display: block;
+        }
+
+        .about-text h3 {
+            color: var(--dark-color);
+            margin-bottom: 30px;
+            font-size: 2.8rem;
+            font-family: 'Noto Nastaliq Urdu', serif;
+            line-height: 1.4;
+        }
+
+        .about-text p {
+            font-size: 1.4rem;
+            line-height: 2;
+            color: var(--text-color);
+            margin-bottom: 30px;
+            font-family: 'El Messiri', sans-serif;
+            text-align: justify;
+        }
+
+        .quran-quote {
+            background: linear-gradient(135deg, rgba(46, 139, 87, 0.1), rgba(151, 188, 98, 0.1));
+            border-right: 5px solid var(--quran-color);
+            padding: 30px;
+            margin: 40px 0;
+            border-radius: 15px;
+            font-family: 'Amiri', serif;
+            font-size: 1.8rem;
+            color: var(--quran-color);
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        /* خدمات دعانویسی */
+        .prayer-services {
+            background: linear-gradient(135deg, #f0f4e8 0%, #e8f0e0 100%);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 45px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            z-index: 1;
+            padding: 45px 35px;
+            text-align: center;
+            border-top: 8px solid;
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card.rizq {
+            border-color: var(--gold-color);
+        }
+
+        .service-card.love {
+            border-color: var(--charity-color);
+        }
+
+        .service-card.charity {
+            border-color: var(--primary-color);
+        }
+
+        .service-icon {
+            font-size: 4.5rem;
+            margin-bottom: 30px;
+        }
+
+        .service-card.rizq .service-icon {
+            color: var(--gold-color);
+        }
+
+        .service-card.love .service-icon {
+            color: var(--charity-color);
+        }
+
+        .service-card.charity .service-icon {
+            color: var(--primary-color);
+        }
+
+        .service-content h3 {
+            color: var(--dark-color);
+            margin-bottom: 25px;
+            font-size: 2rem;
+            font-family: 'Noto Nastaliq Urdu', serif;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 20px;
+        }
+
+        .service-content h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 40%;
+            left: 40%;
+            height: 4px;
+            background: var(--accent-color);
+            border-radius: 2px;
+        }
+
+        .service-content p {
+            font-size: 1.3rem;
+            line-height: 1.9;
+            color: var(--text-color);
+            margin-bottom: 30px;
+            font-family: 'El Messiri', sans-serif;
+            text-align: justify;
+        }
+
+        .service-features {
+            list-style: none;
+            text-align: right;
+            margin: 25px 0;
+        }
+
+        .service-features li {
+            padding: 12px 0;
+            font-size: 1.2rem;
+            position: relative;
+            padding-right: 40px;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+        }
+
+        .service-card.rizq .service-features li::before {
+            content: '💰';
+            position: absolute;
+            right: 0;
+            font-size: 1.5rem;
+        }
+
+        .service-card.love .service-features li::before {
+            content: '❤️';
+            position: absolute;
+            right: 0;
+            font-size: 1.5rem;
+        }
+
+        .service-card.charity .service-features li::before {
+            content: '🤲';
+            position: absolute;
+            right: 0;
+            font-size: 1.5rem;
+        }
+
+        /* کارهای خیر */
+        .charity-section {
+            background: linear-gradient(135deg, rgba(255, 107, 107, 0.05) 0%, rgba(212, 175, 55, 0.05) 100%);
+            text-align: center;
+        }
+
+        .charity-content {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .charity-text {
+            font-size: 1.5rem;
+            line-height: 2;
+            color: var(--text-color);
+            margin-bottom: 50px;
+            font-family: 'El Messiri', sans-serif;
+            text-align: justify;
+            padding: 0 20px;
+        }
+
+        .charity-box {
+            background: white;
+            padding: 50px 40px;
+            border-radius: 25px;
+            box-shadow: var(--shadow);
+            margin-top: 40px;
+            border: 3px solid var(--charity-color);
+            position: relative;
+        }
+
+        .charity-box::before {
+            content: '🤲';
+            position: absolute;
+            top: -25px;
+            right: 50%;
+            transform: translateX(50%);
+            background: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            border: 3px solid var(--charity-color);
+        }
+
+        .charity-box p {
+            font-size: 1.4rem;
+            line-height: 1.9;
+            color: var(--text-color);
+            font-family: 'El Messiri', sans-serif;
+        }
+
+        /* بخش اینستاگرام */
+        .instagram-section {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .instagram-title {
+            font-size: 4rem;
+            margin-bottom: 30px;
+            font-family: 'Noto Nastaliq Urdu', serif;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+            position: relative;
+            display: inline-block;
+        }
+
+        .instagram-title i {
+            margin-left: 20px;
+            font-size: 4.5rem;
+            vertical-align: middle;
+        }
+
+        .instagram-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: white;
+            color: #E1306C;
+            padding: 20px 55px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.8rem;
+            font-weight: 700;
+            font-family: 'El Messiri', sans-serif;
+            transition: var(--transition);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            margin-top: 40px;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .instagram-link i {
+            margin-left: 15px;
+            font-size: 2.2rem;
+        }
+
+        .instagram-link::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 100%;
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743);
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .instagram-link:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.3);
+            color: white;
+        }
+
+        .instagram-link:hover::before {
+            width: 100%;
+        }
+
+        .instagram-username {
+            font-size: 2.8rem;
+            margin-top: 30px;
+            font-family: 'El Messiri', sans-serif;
+            font-weight: 600;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+        }
+
+        .instagram-desc {
+            font-size: 1.5rem;
+            max-width: 800px;
+            margin: 30px auto;
+            font-family: 'El Messiri', sans-serif;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+
+        /* فوتر */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 100px 0 40px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(to right, var(--secondary-color), var(--gold-color));
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 60px;
+            margin-bottom: 70px;
+        }
+
+        .footer-col h3 {
+            font-size: 2.4rem;
+            margin-bottom: 40px;
+            color: var(--gold-color);
+            font-family: 'Noto Nastaliq Urdu', serif;
+            position: relative;
+            padding-bottom: 20px;
+        }
+
+        .footer-col h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 80px;
+            height: 4px;
+            background: var(--accent-color);
+            border-radius: 2px;
+        }
+
+        .footer-col p {
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+            line-height: 2;
+            font-family: 'El Messiri', sans-serif;
+        }
+
+        .prayer-types {
+            list-style: none;
+            font-size: 1.2rem;
+            font-family: 'El Messiri', sans-serif;
+        }
+
+        .prayer-types li {
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            position: relative;
+            padding-right: 35px;
+        }
+
+        .prayer-types li::before {
+            content: '🕌';
+            position: absolute;
+            right: 0;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: var(--transition);
+            font-size: 1.6rem;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .social-links a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--accent-color);
+            transform: scale(0);
+            transition: var(--transition);
+            border-radius: 50%;
+            z-index: -1;
+        }
+
+        .social-links a:hover {
+            transform: translateY(-8px) rotate(5deg);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .social-links a:hover::before {
+            transform: scale(1);
+        }
+
+        .instagram-footer {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 50px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.7);
+            font-family: 'El Messiri', sans-serif;
+        }
+
+        .blessing {
+            font-family: 'Amiri', serif;
+            font-size: 1.8rem;
+            color: var(--gold-color);
+            margin-top: 20px;
+        }
+
+        /* رسپانسیو */
+        @media (max-width: 1200px) {
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+            
+            .hero h1 .highlight {
+                font-size: 3.8rem;
+            }
+            
+            .section-title h2 {
+                font-size: 3.2rem;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+            
+            .about-image {
+                height: 450px;
+                order: 2;
+            }
+            
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .hero h1 .highlight {
+                font-size: 3.3rem;
+            }
+            
+            .hero p {
+                font-size: 1.3rem;
+            }
+            
+            .instagram-title {
+                font-size: 3.2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                right: 0;
+                width: 100%;
+                background-color: white;
+                box-shadow: var(--shadow);
+                padding: 25px;
+                border-radius: 0 0 25px 25px;
+            }
+            
+            nav.active {
+                display: block;
+                animation: slideDown 0.5s ease;
+            }
+            
+            @keyframes slideDown {
+                from { opacity: 0; transform: translateY(-20px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav ul li {
+                margin: 0 0 25px 0;
+                width: 100%;
+                text-align: center;
+            }
+            
+            nav ul li a {
+                display: block;
+                padding: 15px;
+                border-radius: 12px;
+                transition: var(--transition);
+                font-size: 1.4rem;
+            }
+            
+            nav ul li a:hover {
+                background-color: rgba(151, 188, 98, 0.1);
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero {
+                padding: 180px 0 100px;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero h1 .highlight {
+                font-size: 2.8rem;
+            }
+            
+            section {
+                padding: 80px 0;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+            
+            .instagram-title {
+                font-size: 2.5rem;
+            }
+            
+            .instagram-link {
+                padding: 18px 40px;
+                font-size: 1.5rem;
+            }
+            
+            .logo-text {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero h1 .highlight {
+                font-size: 2.3rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2.5rem;
+            }
+            
+            .btn {
+                padding: 15px 35px;
+                font-size: 1.2rem;
+            }
+            
+            .instagram-title {
+                font-size: 2rem;
+            }
+            
+            .instagram-link {
+                padding: 15px 30px;
+                font-size: 1.3rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+            
+            .about-image {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- هدر و ناوبری -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-praying-hands logo-icon"></i>
+                <div class="logo-text">دعانویس تخصصی<br><span>خانم مرضیه</span></div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">خانه</a></li>
+                    <li><a href="#about">درباره مرضیه</a></li>
+                    <li><a href="#services">خدمات دعانویسی</a></li>
+                    <li><a href="#charity">کارهای خیر</a></li>
+                    <li><a href="#instagram">ارتباط با من</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- بخش اصلی -->
+    <main>
+        <!-- هیرو -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <h1>دعانویس تخصصی <span class="highlight">قرآنی</span> و <span class="highlight">بخت‌گشایی</span> با خانم مرضیه</h1>
+                <p>با لطف خداوند متعال و توسل به اهل بیت عصمت و طهارت، دعاهای ویژه قرآنی برای <strong>افزایش رزق و روزی</strong>، <strong>بخت‌گشایی</strong>، <strong>رفع مشکلات</strong> و <strong>اجابت حاجات</strong> نوشته می‌شود. هر دعا با توجه به شرایط فردی و با استخاره از قرآن مجید تنظیم می‌گردد.</p>
+                <a href="#instagram" class="btn">دریافت دعای اختصاصی</a>
+            </div>
+        </section>
+
+        <!-- درباره -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="section-title">
+                    <h2>درباره خانم مرضیه</h2>
+                    <p>دعانویس متخصص با سال‌ها تجربه در نوشتن دعاهای قرآنی و بخت‌گشایی</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-image">
+                        <!-- اینجا می‌توانید عکس خانم مرضیه را قرار دهید -->
+                        <!-- <img src="آدرس-عکس-مرضیه.jpg" alt="خانم مرضیه دعانویس"> -->
+                    </div>
+                    
+                    <div class="about-text">
+                        <h3>سخنی از مرضیه دعانویس</h3>
+                        <p>من <strong>مرضیه</strong>، با لطف و عنایت خداوند متعال و توسل به اهل بیت عصمت و طهارت، سال‌هاست که در زمینه دعانویسی قرآنی فعالیت دارم. تخصص من در نوشتن دعاهای ویژه برای <strong>افزایش رزق و روزی</strong>، <strong>بخت‌گشایی</strong>، <strong>رفع مشکلات زناشویی</strong>، <strong>گشایش در کار</strong> و <strong>حل مشکلات مالی</strong> است.</p>
+                        
+                        <p>هر دعایی که می‌نویسم، پس از استخاره از قرآن کریم و با توجه به شرایط خاص هر فرد تنظیم می‌شود. من معتقدم که دعا کلید گشایش هر مشکلی است، اما باید به درستی و با اخلاص نوشته و خوانده شود.</p>
+                        
+                        <div class="quran-quote">
+                            ﴿وَإِذَا سَأَلَکَ عِبَادِی عَنِّی فَإِنِّی قَرِیبٌ أُجِیبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ﴾<br>
+                            <span style="font-size: 1.4rem; font-family: 'El Messiri', sans-serif;">(سوره بقره، آیه ۱۸۶)</span>
+                        </div>
+                        
+                        <p>تجربه‌های موفق بسیاری داشته‌ام از کسانی که با ایمان و اخلاص، دعاهای نوشته شده را خوانده‌اند و شاهد گشایش در کارهایشان بوده‌اند. هر دعا یک نسخه شخصی‌سازی شده است و برای هر فرد به طور جداگانه نوشته می‌شود.</p>
+                        
+                        <p>من علاوه بر دعانویسی، در کارهای خیر نیز مشارکت فعال دارم و بخشی از درآمد حاصل از دعانویسی را به نیازمندان و امور خیریه اختصاص می‌دهم.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- خدمات دعانویسی -->
+        <section class="prayer-services" id="services">
+            <div class="container">
+                <div class="section-title">
+                    <h2>خدمات تخصصی دعانویسی</h2>
+                    <p>دعاهای قرآنی ویژه برای نیازهای مختلف زندگی</p>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card rizq">
+                        <div class="service-icon">
+                            <i class="fas fa-hand-holding-usd"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>دعای افزایش رزق و روزی</h3>
+                            <p>دعای قرآنی ویژه برای گشایش روزی، افزایش درآمد، رونق کسب‌وکار و جذب فرصت‌های مالی. این دعا با آیات ویژه رزق از قرآن کریم و ادعیه اهل بیت تنظیم می‌شود.</p>
+                            
+                            <ul class="service-features">
+                                <li>گشایش روزی حلال</li>
+                                <li>رونق کسب‌وکار</li>
+                                <li>جذب فرصت‌های مالی</li>
+                                <li>رفع فقر و تنگدستی</li>
+                                <li>برکت در مال و زندگی</li>
+                            </ul>
+                            
+                            <a href="#instagram" class="btn" style="background: linear-gradient(135deg, var(--gold-color), #B8860B); margin-top: 20px;">درخواست دعای رزق</a>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card love">
+                        <div class="service-icon">
+                            <i class="fas fa-heart-circle"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>دعای بخت‌گشایی و ازدواج</h3>
+                            <p>دعای ویژه برای بخت‌گشایی، ازدواج آسان، جذب همسر مناسب، بهبود روابط زناشویی و حل مشکلات عاطفی. این دعا با آیات مربوط به ازدواج و ادعیه خاص تنظیم می‌گردد.</p>
+                            
+                            <ul class="service-features">
+                                <li>بخت‌گشایی و ازدواج</li>
+                                <li>جذب همسر مناسب</li>
+                                <li>بهبود روابط زناشویی</li>
+                                <li>حل مشکلات عاطفی</li>
+                                <li>محبت بین زوجین</li>
+                            </ul>
+                            
+                            <a href="#instagram" class="btn" style="background: linear-gradient(135deg, var(--charity-color), #C2185B); margin-top: 20px;">درخواست دعای بخت‌گشایی</a>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card charity">
+                        <div class="service-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <div class="service-content">
+                            <h3>دعای حل مشکلات و کارهای خیر</h3>
+                            <p>دعای ویژه برای رفع مشکلات زندگی، دفع بلاها، سلامتی، موفقیت و همراه با توصیه‌های کار خیر. این دعاها با صدقه و کار خیر همراه است.</p>
+                            
+                            <ul class="service-features">
+                                <li>رفع مشکلات زندگی</li>
+                                <li>سلامتی و تندرستی</li>
+                                <li>موفقیت در امور</li>
+                                <li>دفع بلا و چشم‌زخم</li>
+                                <li>حل دعوا و مشکلات حقوقی</li>
+                            </ul>
+                            
+                            <a href="#instagram" class="btn" style="background: linear-gradient(135deg, var(--primary-color), #1B5E20); margin-top: 20px;">درخواست دعای مشکل‌گشا</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- کارهای خیر -->
+        <section class="charity-section" id="charity">
+            <div class="container">
+                <div class="section-title">
+                    <h2>کارهای خیر و نیکوکاری</h2>
+                    <p>بخشی از درآمد دعانویسی به نیازمندان و کارهای خیر اختصاص می‌یابد</p>
+                </div>
+                
+                <div class="charity-content">
+                    <div class="charity-text">
+                        <p>من <strong>مرضیه</strong> معتقدم که دعا زمانی تاثیرگذارتر است که با کار خیر همراه باشد. به همین دلیل، بخشی از درآمد حاصل از دعانویسی را به امور خیریه اختصاص می‌دهم. این کارهای خیر شامل:</p>
+                    </div>
+                    
+                    <div class="charity-box">
+                        <p>۱. کمک به کودکان بی‌سرپرست و بدسرپرست<br>
+                        ۲. حمایت از خانواده‌های نیازمند و بی‌بضاعت<br>
+                        ۳. مشارکت در ساخت مساجد و اماکن مذهبی<br>
+                        ۴. کمک به بیماران نیازمند به درمان<br>
+                        ۵. اطعام نیازمندان در مناسبت‌های مذهبی<br>
+                        ۶. تهیه جهیزیه برای دختران نیازمند</p>
+                        
+                        <p style="margin-top: 30px; font-size: 1.5rem; color: var(--primary-color); font-weight: bold;">
+                            "دعا را با صدقه بخوانید که صدقه دعا را به اجابت نزدیک‌تر می‌کند"
+                        </p>
+                    </div>
+                    
+                    <div style="margin-top: 50px;">
+                        <p style="font-size: 1.4rem; font-family: 'El Messiri', sans-serif;">
+                            هر یک از شما که دعایی دریافت می‌کنید، بدانید که بخشی از هزینه آن به نیازمندان اختصاص می‌یابد و این خود باعث برکت بیشتر دعای شما خواهد شد.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- بخش اینستاگرام -->
+        <section class="instagram-section" id="instagram">
+            <div class="container">
+                <h2 class="instagram-title">
+                    <i class="fab fa-instagram"></i>
+                    برای دریافت دعا اینجا کلیک کنید
+                </h2>
+                
+                <p class="instagram-desc">
+                    برای دریافت دعای اختصاصی قرآنی، بخت‌گشایی، افزایش رزق و روزی، یا حل مشکلات زندگی، از طریق پیج اینستاگرام با من در ارتباط باشید.
+                </p>
+                
+                <div class="instagram-username">
+                    @ahvaz_090
+                </div>
+                
+                <a href="https://www.instagram.com/ahvaz_090?igsh=a2NncjQyaDQzemly" target="_blank" class="instagram-link">
+                    <i class="fab fa-instagram"></i>
+                    ارتباط در اینستاگرام
+                </a>
+                
+                <div style="margin-top: 50px; font-size: 1.4rem; font-family: 'El Messiri', sans-serif;">
+                    <p><i class="fas fa-star" style="margin-left: 10px; color: var(--gold-color);"></i> دعای رزق و روزی</p>
+                    <p><i class="fas fa-star" style="margin-left: 10px; color: var(--charity-color);"></i> دعای بخت‌گشایی</p>
+                    <p><i class="fas fa-star" style="margin-left: 10px; color: var(--primary-color);"></i> دعای حل مشکلات</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- فوتر -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>دعانویس مرضیه</h3>
+                    <p>با توکل به خداوند متعال و توسل به اهل بیت عصمت و طهارت، دعاهای قرآنی ویژه برای نیازهای مختلف زندگی نوشته می‌شود. هر دعا پس از استخاره و با توجه به شرایط فردی تنظیم می‌گردد.</p>
+                    
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/ahvaz_090?igsh=a2NncjQyaDQzemly" target="_blank" class="instagram-footer" title="اینستاگرام">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" title="واتساپ">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" title="تلگرام">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>انواع دعاها</h3>
+                    <ul class="prayer-types">
+                        <li>دعای افزایش رزق و روزی</li>
+                        <li>دعای بخت‌گشایی و ازدواج</li>
+                        <li>دعای رفع مشکلات زناشویی</li>
+                        <li>دعای گشایش در کار و تجارت</li>
+                        <li>دعای دفع بلا و چشم‌زخم</li>
+                        <li>دعای سلامتی و تندرستی</li>
+                        <li>دعای موفقیت در امور</li>
+                        <li>دعای حل مشکلات حقوقی</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>نکات مهم</h3>
+                    <p>۱. هر دعا مختص یک نفر نوشته می‌شود<br>
+                    ۲. دعا پس از استخاره از قرآن تنظیم می‌گردد<br>
+                    ۳. همراه دعا، توصیه‌های لازم ارائه می‌شود<br>
+                    ۴. بخشی از درآمد به کار خیر اختصاص می‌یابد<br>
+                    ۵. ایمان و اخلاص در خواندن دعا شرط است</p>
+                    
+                    <p style="margin-top: 30px; color: var(--secondary-color); font-size: 1.4rem;">
+                        <i class="fas fa-quote-right" style="margin-left: 10px;"></i>
+                        دعا کلید گشایش هر مشکلی است
+                    </p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© کلیه حقوق برای دعانویس تخصصی خانم مرضیه محفوظ می‌باشد. ۱۴۰۳</p>
+                <div class="blessing">
+                    اللهم صل علی محمد و آل محمد و عجل فرجهم
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // منو موبایل
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            mainNav.classList.toggle('active');
+            if (mainNav.classList.contains('active')) {
+                mobileMenuBtn.innerHTML = '<i class="fas fa-times"></i>';
+                mobileMenuBtn.style.transform = 'rotate(90deg)';
+            } else {
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                mobileMenuBtn.style.transform = 'rotate(0)';
+            }
+        });
+        
+        // بستن منو با کلیک روی لینک‌ها
+        const navLinks = document.querySelectorAll('nav ul li a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                if (mainNav.classList.contains('active')) {
+                    mainNav.classList.remove('active');
+                    mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                    mobileMenuBtn.style.transform = 'rotate(0)';
+                }
+            });
+        });
+        
+        // اسکرول نرم
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // انیمیشن برای عناصر
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+        
+        // مشاهده عناصر برای انیمیشن
+        document.querySelectorAll('.service-card, .charity-box').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
